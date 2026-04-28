@@ -149,3 +149,38 @@ Project Console: https://console.firebase.google.com/project/PROJECT_ID/overview
 ```
 
 </details>
+
+## Enabled experiments
+
+```
+│ Enabled │ Name                           │ Description                                                                 │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ y       │ functionsv2deployoptimizations │ Optimize deployments of v2 firebase functions                               │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ y       │ webframeworks                  │ Native support for popular web frameworks                                   │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ y       │ pintags                        │ Adds the pinTag option to Run and Functions rewrites                        │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ y       │ apphosting                     │ Allow CLI option for Frameworks                                             │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ y       │ genkit                         │ Enable Genkit related features.                                             │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ y       │ mcp                            │ Adds experimental `firebase mcp` command for running a Firebase MCP server. │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ y       │ fdcift                         │ Enable instrumentless trial for Data Connect                                │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ y       │ fdcwebhooks                    │ Enable Firebase Data Connect webhooks feature.                              │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ y       │ fdcrealtime                    │ Enable Firebase Data Connect realtime feature.                              │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ n       │ deletegcfartifacts             │ Add the functions:deletegcfartifacts command to purge docker build images   │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ n       │ legacyRuntimeConfigCommands    │ Expose legacy functions.config() CLI commands                               │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ n       │ appsinit                       │ Adds experimental `apps:init` command.                                      │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ n       │ mcpalpha                       │ Opt-in to early MCP features before they're widely released.                │
+├─────────┼────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ n       │ apptesting                     │ Adds experimental App Testing feature                                       │
+└─────────┴────────────────────────────────┴─────────────────────────────────────────────────────────────────────────────┘
+```
